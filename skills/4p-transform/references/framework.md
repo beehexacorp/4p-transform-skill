@@ -22,22 +22,35 @@ The critical challenge that makes the change worth doing.
 
 What the enterprise builds, buys or deploys to create value.
 
-- A product can serve the enterprise itself, its customers, or both: Internal teams, Existing customers, New customers.
-- The enterprise can build it in house or buy it: Own it outright, Subscribe to it.
+- A product can serve the enterprise itself, its customers, or both.
+  - Internal teams
+  - Existing customers
+  - New customers
+- The enterprise can build it in house or buy it.
+  - Own it outright
+  - Subscribe to it
 - Bought as a subscription, a product arrives as a service, so the line between the two is blurring.
 
 ### People (Who)
 
-Everyone who uses the product or lives with the problem.
+The people the change empowers, and everyone else it affects.
 
-- Internal people work inside the enterprise: staff, teams and leaders.
-- External people work outside it, yet the change reaches them too: Customers, Partners, Suppliers, The wider supply chain.
+- Inside the enterprise: its staff, teams and leaders.
+- Outside the enterprise: everyone the change reaches beyond its walls.
+  - Customers
+  - Partners
+  - Suppliers
+  - The rest of the supply chain
+  - Competitors
 
 ### Protocol (How)
 
 How People, Problem and Product interact with one another.
 
-- How people work with one another, the interaction everything else depends on: Inside teams, Across departments, With customers and partners.
+- How people work with one another, the interaction everything else depends on.
+  - Inside teams
+  - Across departments
+  - With customers and partners
 - How people use the product.
 - How people experience and handle the problem.
 - How the product solves the problem.
@@ -58,15 +71,15 @@ Start with any P and consider the other three. Protocol connects them; these pro
 
 - Name the Problem: Say whether it starts inside the enterprise or outside it, then ask “why?” five times to reach the root cause.
 - Describe the Product: Describe the product involved in the change, who it serves and the problem it addresses.
-- List the People: Name everyone who lives with the problem or will live with the change, inside the enterprise and outside it.
-- Describe the Protocol: Describe how people work together, how they use the product and how they handle the problem. Consider how these connections change.
-- Answer the core question: Fill in one sentence with all four Ps. A part you can’t fill in is a question you still need to answer.
+- List the People: Name the people the change empowers and everyone else it affects, inside the enterprise and beyond its walls.
+- Describe the Protocol: Describe how people work together, how they use the product, how they handle the problem and how the product solves it. Consider how these connections change.
+- Answer the core question: Fill in one sentence with all four Ps. Its People are the people the product empowers; keep everyone else the change affects in view. A part you can’t fill in is a question you still need to answer.
 
 The one-page 4P Transform canvas (https://4ptransform.org/canvas/) puts Protocol in the centre; any P can be the starting point. Prompts per box:
 
-- Protocol (How): How do people work with one another today? / How do they use the product, and how do they handle the problem? / What should change in how they work together?
+- Protocol (How): How do people work with one another today? / How do they use the product, and how do they handle the problem? / How does the product solve the problem? / What should change in these connections?
 - Problem (Why): Internal or external? / Why? Why? Why? Why? Why? The root cause:
-- People (Who): Inside: staff, teams, leaders / Outside: customers, partners, suppliers
+- People (Who): Who does the change empower? Who else does it affect? / Inside: staff, teams, leaders / Outside: customers, partners, suppliers, competitors
 - Product (What): Build, buy outright or subscribe? / Who is it for: internal teams, existing or new customers?
 
 ## Kinds of transformation
@@ -77,13 +90,13 @@ Transformation does not have to start big; a change to any one of the four Ps mo
 - Reach a new customer segment.
 - Change how people communicate with one another.
 - Automate the manual status updates that pass between internal tools.
-- Standardize UI components so navigation and onboarding get simpler.
-- Add small integration points between modules you already run.
+- Make software screens look and work the same way so people can find their way around and learn more easily.
+- Add small connections between parts of the software you already use.
 
 ## Examples (27)
 
 - Marketing & Sales: Product: HubSpot CRM. People: Marketing and sales teams. Problem: Finding more customers and tracking lead conversion. Protocol: Improve how marketing attracts customers and automatically track potential customers.
-- Retail: Product: Loyalty app. People: Sales team. Problem: Declining customer retention rate. Protocol: Automated points accumulation and offer notifications via SMS/Zalo.
+- Retail: Product: Loyalty app. People: Sales team and customers. Problem: Declining customer retention rate. Protocol: Automated points accumulation and offer notifications via SMS/Zalo.
 - Manufacturing: Product: IoT equipment-monitoring sensors. People: Operations engineers. Problem: Sudden machinery downtime that causes cost waste. Protocol: Use live equipment data to predict when maintenance is needed.
 - Healthcare: Product: Telehealth portal. People: Doctors and patients. Problem: Overcrowding at in-person clinics and long waiting times. Protocol: Book appointments and hold consultations online using consistent steps.
 - Agriculture: Product: Smart automated irrigation system. People: Farmers. Problem: Water waste and high labor costs during dry seasons. Protocol: Adjusting water volume based on real-time soil moisture data.
@@ -104,7 +117,7 @@ Transformation does not have to start big; a change to any one of the four Ps mo
 - Adding Sales Channel: Product: Social commerce module. People: Sales team and online shoppers. Problem: Revenue stagnation from relying on a single sales channel. Protocol: Buy directly on social media and automatically keep order details in sync.
 - E-commerce Expansion: Product: Online storefront & marketplace connector. People: Sales and fulfillment teams. Problem: Limited reach and revenue caps from physical stores. Protocol: Automatically keep stock levels consistent across sales channels, manage orders digitally and process payments together.
 - Switching from MS 365 to Google Workspace: Product: Google Workspace. People: Employees and IT teams. Problem: High software licence costs, the work of maintaining older desktop software and difficulty working together in real time. Protocol: Edit shared documents online, manage cloud services in one place and communicate through connected web tools.
-- AI Customer Support: Product: AI customer support agent. People: Support agents and customer service managers. Problem: High ticket volumes, long response delays and 24/7 coverage gaps. Protocol: Automatically identify what customers need, answer common questions and pass conversations to human support agents.
+- AI Customer Support: Product: AI customer support agent. People: Customers, support agents and customer service managers. Problem: High ticket volumes, long response delays and 24/7 coverage gaps. Protocol: Automatically identify what customers need, answer common questions and pass conversations to human support agents.
 - AI Predictive Analytics in Supply Chain: Product: Predictive supply chain platform. People: Inventory managers and procurement teams. Problem: Stockouts, excess inventory costs and inaccurate manual forecasting. Protocol: Use AI to analyze past trends and current market changes, and automatically trigger reorders.
 - AI Code Generation & Refactoring: Product: AI coding assistant. People: Software engineers and QA testers. Problem: Slow software development, extra work caused by past coding shortcuts and repeatedly writing standard code. Protocol: Suggest code as it is written, automatically create tests for individual code parts and review code with AI.
 - Beverages / Everyday Consumer Goods (Coca-Cola Product Launch): Product: New beverage product line. People: Brand marketing team and retail partners. Problem: Shifting consumer preferences and market competition risks. Protocol: Run promotions automatically, coordinate distribution and track sales as they happen.
@@ -114,7 +127,7 @@ Transformation does not have to start big; a change to any one of the four Ps mo
 
 - [Home](https://4ptransform.org/): the framework, how to apply it, transformation, examples and the author
 - [The 4P Transform canvas](https://4ptransform.org/canvas/): one-page canvas to fill in with a team, printable on A4
-- [Workshop kit](https://4ptransform.org/workshop/): a 90-minute facilitator guide to think one real change through with a team (in development: may change, no facilitated workshops yet)
+- [Workshop kit](https://4ptransform.org/workshop/): a 90-minute facilitator guide to think one real change through with a team (in development: may change; readers can run it themselves, no one offers a led workshop yet)
 - [Vision and principles](https://4ptransform.org/principles/): what keeps 4P Transform on course
 - [4P Transform: Understanding Change Through Four Interconnected Elements](https://4ptransform.org/articles/understanding-change/): Change can start from any P, but no P changes in isolation.
 - [From TCP/IP to MCP: Protocol History in a Nutshell](https://4ptransform.org/articles/protocol-history/): A short history of protocol innovation in information technology.

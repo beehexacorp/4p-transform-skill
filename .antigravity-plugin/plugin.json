@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "4p-transform",
   "displayName": "4P Transform",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "4P Transform by Phan Vu Giap: think a change through with Problem, Product, People and Protocol, and end with a filled one-page canvas.",
   "logo": "./assets/icon.png",
   "author": {
