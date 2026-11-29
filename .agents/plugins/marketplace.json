@@ -1,0 +1,20 @@
+{
+  "name": "4ptransform-org",
+  "interface": {
+    "displayName": "4P Transform"
+  },
+  "plugins": [
+    {
+      "name": "4p-transform",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
