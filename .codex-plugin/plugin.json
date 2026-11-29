@@ -9,11 +9,30 @@
   "homepage": "https://4ptransform.org",
   "repository": "https://github.com/beehexacorp/4p-transform-skill",
   "license": "CC-BY-NC-SA-4.0",
-  "keywords": ["digital-transformation", "framework", "4p-transform", "change"],
+  "keywords": [
+    "digital-transformation",
+    "framework",
+    "4p-transform",
+    "change"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "4P Transform",
     "shortDescription": "Think a change through",
-    "developerName": "Phan Vu Giap"
+    "longDescription": "4P Transform by Phan Vu Giap (4ptransform.org) is a thinking framework that helps people understand a change before they act. The assistant walks you through the four Ps: Problem (Why), Product (What), People (Who) and Protocol (How), with Protocol at the centre. Start from whichever P you know best. It asks one or two questions at a time, ends with a filled one-page canvas and one sentence that answers the core question: Which specific Product empowers People to overcome a critical Problem through a clear Protocol? It also tells you which parts you still can't answer.\n\nIt is not a method for choosing software or vendors, not a sales tool for any product, and not a replacement for expert advice in law, finance or a specific industry.",
+    "developerName": "Phan Vu Giap",
+    "category": "Productivity",
+    "capabilities": [
+      "Walk through the four Ps",
+      "Fill the one-page 4P Transform canvas"
+    ],
+    "websiteURL": "https://4ptransform.org",
+    "supportURL": "https://github.com/beehexacorp/4p-transform-skill/issues",
+    "privacyPolicyURL": "https://4ptransform.org/privacy/",
+    "defaultPrompt": [
+      "Use 4P Transform to think through moving our sales team from spreadsheets to a CRM"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
   }
 }
