@@ -1,6 +1,6 @@
 {
-  "name": "4p-transform",
-  "version": "2.0.0",
+  "name": "4p-simple-transform",
+  "version": "2.1.0",
   "description": "4P Transform by Phan Vu Giap: think a change through with Problem (Why), Product (What), People (Who) and Protocol (How), with Protocol at the centre.",
   "author": {
     "name": "Phan Vu Giap",
@@ -10,8 +10,10 @@
   "keywords": [
     "digital-transformation",
     "framework",
+    "4p-simple-transform",
     "4p-transform",
     "change"
   ],
-  "license": "CC-BY-NC-SA-4.0"
+  "license": "CC-BY-NC-SA-4.0",
+  "skills": "./claude-skills/"
 }
