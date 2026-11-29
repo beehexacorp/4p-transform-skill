@@ -23,12 +23,13 @@ The change is in the arguments or the user's message. If there is none, ask the 
    Ask "why?" five times, one at a time, to get past the symptom to the root cause.
 3. **Product (What).** What is built, bought or deployed? Who is it for: internal teams, existing customers or new
    customers? Is it built in house, bought outright or subscribed to?
-4. **People (Who).** Everyone who lives with the problem or will live with the change: inside (staff, teams,
-   leaders) and outside (customers, partners, suppliers, the wider supply chain).
+4. **People (Who).** The people the change empowers, and everyone else it affects: inside the enterprise (staff,
+   teams, leaders) and outside it (customers, partners, suppliers, the rest of the supply chain, competitors).
 5. **Protocol (How), at the centre.** How people work with one another, how they use the product, how they handle
    the problem, and how the product solves it. What should change in these connections? No P changes in isolation.
-6. **Answer the core question** in one sentence with all four Ps. A part the user can't fill in is a question they
-   still need to answer: say so plainly.
+6. **Answer the core question** in one sentence with all four Ps. Its People are the people the product empowers;
+   keep everyone else the change affects in view. A part the user can't fill in is a question they still need to
+   answer: say so plainly.
 
 Ask one or two questions at a time and use the user's own words. When it helps, show a similar example from
 `references/framework.md`.
