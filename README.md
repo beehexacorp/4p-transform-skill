@@ -22,7 +22,8 @@ that answers the core question:
 codex plugin marketplace add beehexacorp/4p-transform-skill
 ```
 
-Then run `codex`, open `/plugins`, install **4P Transform** and start a new session.
+Then install it with `codex plugin add 4p-transform@4ptransform-org` (or from `/plugins` inside Codex) and start a
+new session.
 
 **Google Antigravity CLI**
 
@@ -40,7 +41,7 @@ Copy the folder `skills/4p-transform/` (with its `references/` folder) into your
 | Tool | Command |
 |---|---|
 | Claude Code | `/4p-transform We want to move our sales team from spreadsheets to a CRM` |
-| Codex | `$4p-transform We want to move our sales team from spreadsheets to a CRM` |
+| Codex | `$4p-transform:4p-transform We want to move our sales team from spreadsheets to a CRM` |
 | Antigravity CLI | `/4p-transform We want to move our sales team from spreadsheets to a CRM` |
 
 You can also just say that you want to think a change through with 4P Transform. Start from whichever P you know
