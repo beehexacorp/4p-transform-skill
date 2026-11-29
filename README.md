@@ -1,27 +1,51 @@
-# 4P Transform for Claude
+# 4P Transform skill for Claude, Codex and Antigravity
 
 [4P Transform](https://4ptransform.org) by [Phan Vu Giap](https://phanvugiap.com/): think a change through with
-Problem (Why), Product (What), People (Who) and Protocol (How). Claude asks about each P in turn, with Protocol at
+Problem (Why), Product (What), People (Who) and Protocol (How). The AI assistant asks about each P in turn, with Protocol at
 the centre. It ends with a filled one-page canvas and one sentence
 that answers the core question:
 
 > Which specific Product empowers People to overcome a critical Problem through a clear Protocol?
 
-## Install (Claude Code)
+## Install
+
+**Claude Code**
 
 ```
 /plugin marketplace add beehexacorp/4p-transform-skill
 /plugin install 4p-transform@4ptransform.org
 ```
 
+**OpenAI Codex**
+
+```
+codex plugin marketplace add beehexacorp/4p-transform-skill
+```
+
+Then run `codex`, open `/plugins`, install **4P Transform** and start a new session.
+
+**Google Antigravity CLI**
+
+```
+agy plugin install https://github.com/beehexacorp/4p-transform-skill
+```
+
+**Any agent that reads Agent Skills**
+
+Copy the folder `skills/4p-transform/` (with its `references/` folder) into your agent's skills folder, for example
+`.agents/skills/` in your project.
+
 ## Use
 
-```
-/4p-transform We want to move our sales team from spreadsheets to a CRM
-```
+| Tool | Command |
+|---|---|
+| Claude Code | `/4p-transform We want to move our sales team from spreadsheets to a CRM` |
+| Codex | `$4p-transform We want to move our sales team from spreadsheets to a CRM` |
+| Antigravity CLI | `/4p-transform We want to move our sales team from spreadsheets to a CRM` |
 
-Start from whichever P you know best. Claude asks one or two questions at a time and tells you which parts of the
-core question you still can't answer.
+You can also just say that you want to think a change through with 4P Transform. Start from whichever P you know
+best. The assistant asks one or two questions at a time and tells you which parts of the core question you still
+can't answer.
 
 ## What it is not
 
@@ -30,7 +54,7 @@ advice in law, finance or a specific industry.
 
 ## Keeping it current
 
-`skills/4ptransform/references/framework.md` is generated from the 4ptransform.org site (`llms.txt`). It is updated
+`skills/4p-transform/references/framework.md` is generated from the 4ptransform.org site (`llms.txt`). It is updated
 from there after each framework version; don't edit it by hand.
 
 ## Licence

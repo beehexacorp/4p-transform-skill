@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "4p-transform",
+  "displayName": "4P Transform",
+  "version": "2.0.0",
+  "description": "4P Transform by Phan Vu Giap: think a change through with Problem, Product, People and Protocol, and end with a filled one-page canvas.",
+  "logo": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Phan Vu Giap",
+    "url": "https://phanvugiap.com/"
+  },
+  "suggestedPrompts": [
+    "Use 4P Transform to think through moving our sales team from spreadsheets to a CRM"
+  ],
+  "homepage": "https://4ptransform.org",
+  "repository": "https://github.com/beehexacorp/4p-transform-skill",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": ["digital-transformation", "framework", "4p-transform", "change"]
+}
