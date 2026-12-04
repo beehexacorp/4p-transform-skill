@@ -53,6 +53,11 @@ can't answer.
 Not a method for choosing software or vendors, not a sales tool for any product, and not a replacement for expert
 advice in law, finance or a specific industry.
 
+## More from Beehexa
+
+Part of Beehexa's open-source work:
+[4P Transform skill on beehexa.com](https://www.beehexa.com/resources/open-source/4p-transform-skill/)
+
 ## Keeping it current
 
 `skills/4p-transform/references/framework.md` is generated from the 4ptransform.org site (`llms.txt`). It is updated
