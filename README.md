@@ -40,7 +40,7 @@ Copy the folder `skills/4p-transform/` (with its `references/` folder) into your
 
 | Tool | Command |
 |---|---|
-| Claude Code | `/4p-simple-transform We want to move our sales team from spreadsheets to a CRM` (or `/4p-transform`) |
+| Claude Code | `/4p-simple-transform:4p-simple-transform We want to move our sales team from spreadsheets to a CRM` (or `/4p-simple-transform:4p-transform`) |
 | Codex | `$4p-transform:4p-transform We want to move our sales team from spreadsheets to a CRM` |
 | Antigravity CLI | `/4p-transform We want to move our sales team from spreadsheets to a CRM` |
 
