@@ -7,7 +7,18 @@ that answers the core question:
 
 > Which specific Product empowers People to overcome a critical Problem through a clear Protocol?
 
-## Install
+## Requirements
+
+One of:
+
+- [Claude Code](https://claude.com/claude-code) (plugin)
+- OpenAI Codex (plugin)
+- Google Antigravity CLI (`agy`, plugin)
+- Any other agent that reads Agent Skills (`SKILL.md` folders)
+
+The skill is plain instructions (no scripts), so it needs no extra API keys or setup.
+
+## Installation
 
 **Claude Code**
 
@@ -36,7 +47,7 @@ agy plugin install https://github.com/beehexacorp/4p-transform-skill
 Copy the folder `skills/4p-transform/` (with its `references/` folder) into your agent's skills folder, for example
 `.agents/skills/` in your project.
 
-## Use
+## Usage
 
 | Tool | Command |
 |---|---|
@@ -53,17 +64,17 @@ can't answer.
 Not a method for choosing software or vendors, not a sales tool for any product, and not a replacement for expert
 advice in law, finance or a specific industry.
 
-## More from Beehexa
-
-Part of Beehexa's open-source work:
-[4P Transform skill on beehexa.com](https://www.beehexa.com/resources/open-source/4p-transform-skill/)
-
 ## Keeping it current
 
 `skills/4p-transform/references/framework.md` is generated from the 4ptransform.org site (`llms.txt`). It is updated
 from there after each framework version; don't edit it by hand.
 
-## Licence
+## More from Beehexa
+
+Part of Beehexa's open-source work:
+[4P Transform skill on beehexa.com](https://www.beehexa.com/resources/open-source/4p-transform-skill/)
+
+## License
 
 4P Transform © 2026 Phan Vu Giap, licensed under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). See `LICENSE`.
