@@ -1,6 +1,6 @@
 {
   "name": "4p-transform",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "4P Transform by Phan Vu Giap: think a change through with Problem (Why), Product (What), People (Who) and Protocol (How), with Protocol at the centre.",
   "author": {
     "name": "Phan Vu Giap",
@@ -31,8 +31,6 @@
     "privacyPolicyURL": "https://4ptransform.org/privacy/",
     "defaultPrompt": [
       "Use 4P Transform to think through moving our sales team from spreadsheets to a CRM"
-    ],
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    ]
   }
 }
