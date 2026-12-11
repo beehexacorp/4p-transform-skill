@@ -5,4 +5,6 @@ disable-model-invocation: true
 argument-hint: "[the change you want to think through]"
 ---
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/4p-transform/SKILL.md` and follow it exactly, with `${CLAUDE_PLUGIN_ROOT}/skills/4p-transform/references/framework.md` as the framework. The change to think through: $ARGUMENTS
+Run the 4p-transform skill of this plugin. Its files sit two folders above this skill's base directory, in `skills/4p-transform/`: read `SKILL.md` there and follow it exactly, with `references/framework.md` in the same folder as the framework.
+
+The change to think through is the text the user typed after the command. If there is none, ask the user in one line what change they want to think through.

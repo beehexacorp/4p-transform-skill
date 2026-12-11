@@ -2,7 +2,7 @@
 
 > 4P Transform is a thinking framework that helps people understand change before they act, through four connected elements: Problem (Why), Product (What), People (Who) and Protocol (How). Vision: Help enterprises and individuals streamline the decision-making process with confidence.
 
-Current version: 4P Transform v1.0, live since 2026-11-20. Author: Phan Vu Giap (https://phanvugiap.com/). The name is "4P Transform"; Product, Problem, People and Protocol are "the four Ps". Licence: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Current version: 4P Transform v1.2.2, live since 2026-12-04. Author: Phan Vu Giap. The name is "4P Transform"; Product, Problem, People and Protocol are "the four Ps". Licence: CC BY-NC-SA 4.0.
 
 ## The core question
 
@@ -75,7 +75,7 @@ Start with any P and consider the other three. Protocol connects them; these pro
 - Describe the Protocol: Describe how people work together, how they use the product, how they handle the problem and how the product solves it. Consider how these connections change.
 - Answer the core question: Fill in one sentence with all four Ps. Its People are the people the product empowers; keep everyone else the change affects in view. A part you can’t fill in is a question you still need to answer.
 
-The one-page 4P Transform canvas (https://4ptransform.org/canvas/) puts Protocol in the centre; any P can be the starting point. Prompts per box:
+The one-page 4P Transform canvas puts Protocol in the centre; any P can be the starting point. Prompts per box:
 
 - Protocol (How): How do people work with one another today? / How do they use the product, and how do they handle the problem? / How does the product solve the problem? / What should change in these connections?
 - Problem (Why): Internal or external? / Why? Why? Why? Why? Why? The root cause:
@@ -123,13 +123,14 @@ Transformation does not have to start big; a change to any one of the four Ps mo
 - Beverages / Everyday Consumer Goods (Coca-Cola Product Launch): Product: New beverage product line. People: Brand marketing team and retail partners. Problem: Shifting consumer preferences and market competition risks. Protocol: Run promotions automatically, coordinate distribution and track sales as they happen.
 - EU Regulatory Compliance & Competitive Strategy: Product: EU regulatory compliance platform. People: Compliance officers and strategy executives. Problem: Navigating complex EU digital regulations while staying competitive against US rivals. Protocol: Automatically record actions for review, continuously monitor policies and manage data under shared rules.
 
-## Pages
+## Pages on the 4P Transform website
 
-- [Home](https://4ptransform.org/): the framework, how to apply it, transformation, examples and the author
-- [The 4P Transform canvas](https://4ptransform.org/canvas/): one-page canvas to fill in with a team, printable on A4
-- [Workshop kit](https://4ptransform.org/workshop/): a 90-minute facilitator guide to think one real change through with a team (in development: may change; readers can run it themselves, no one offers a led workshop yet)
-- [Vision and principles](https://4ptransform.org/principles/): what keeps 4P Transform on course
-- [4P Transform: Understanding Change Through Four Interconnected Elements](https://4ptransform.org/articles/understanding-change/): Change can start from any P, but no P changes in isolation.
-- [From TCP/IP to MCP: Protocol History in a Nutshell](https://4ptransform.org/articles/protocol-history/): A short history of protocol innovation in information technology.
-- [Why Protocol Matters More Than Ever in the AI Era](https://4ptransform.org/articles/protocol-in-the-ai-era/): AI products change in months. The protocols around them, from MCP and A2A to the rules inside each business, decide whether AI can be trusted to act.
-- [Changelog](https://4ptransform.org/changelog/): versions of the framework
+- Home: the framework, how to apply it, transformation, examples and the author
+- The 4P Transform canvas: one-page canvas to fill in with a team, printable on A4
+- Workshop kit: a 90-minute facilitator guide to think one real change through with a team (in development: may change; readers can run it themselves, no one offers a led workshop yet)
+- AI skill: use the 4P Transform skill for Claude Code, OpenAI Codex and Google Antigravity
+- Vision and principles: what keeps 4P Transform on course
+- 4P Transform: Understanding Change Through Four Interconnected Elements: Change can start from any P, but no P changes in isolation.
+- From TCP/IP to MCP: Protocol History in a Nutshell: A short history of protocol innovation in information technology.
+- Why Protocol Matters More Than Ever in the AI Era: AI products change in months. The protocols around them, from MCP and A2A to the rules inside each business, decide whether AI can be trusted to act.
+- Changelog: versions of the framework
