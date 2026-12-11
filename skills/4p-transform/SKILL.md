@@ -1,13 +1,13 @@
 ---
 name: 4p-transform
-description: 4P Transform by Phan Vu Giap (4ptransform.org): think a change through with Problem, Product, People and Protocol. Walks the user through the four Ps (Problem/Why, Product/What, People/Who, Protocol/How, with Protocol at the centre), fills the one-page canvas and answers the core question. Use when the user types /4p-transform, mentions 4P Transform, or wants to think through a digital transformation, a new product, a new tool or a change in how people work.
+description: "4P Transform by Phan Vu Giap: think a change through with Problem, Product, People and Protocol. Walks the user through the four Ps (Problem/Why, Product/What, People/Who, Protocol/How, with Protocol at the centre), fills the one-page canvas and answers the core question. Use when the user types /4p-transform, mentions 4P Transform, or wants to think through a digital transformation, a new product, a new tool or a change in how people work."
 license: CC-BY-NC-SA-4.0
 ---
 
 # 4P Transform
 
 4P Transform is a thinking framework that helps people understand a change before they act. Read
-`references/framework.md` first: it is the current version of the framework, generated from 4ptransform.org.
+`references/framework.md` first: it is the current version of the framework, generated from the 4P Transform website.
 Use only the ideas in that file. Don't add concepts, steps or scoring the framework doesn't hold.
 
 ## The core question
@@ -16,7 +16,7 @@ Use only the ideas in that file. Don't add concepts, steps or scoring the framew
 
 ## How to run a session
 
-The change is in the arguments or the user's message. If there is none, ask the user in one line what change they want to think through.
+The change is the text the user typed after the command, or it is in the user's message. If there is none, ask the user in one line what change they want to think through.
 
 1. **Start from any P.** Begin with the P the user already knows best. There is no fixed order, but cover all four.
 2. **Problem (Why).** Is it internal (processes, systems, teams) or external (customers, partners, the market)?
@@ -48,7 +48,7 @@ End with the filled canvas in Markdown:
 **Open questions:** …
 ```
 
-Then point to the printable canvas: https://4ptransform.org/canvas/
+Then tell the user that a printable A4 version of the canvas is on the 4P Transform website.
 
 ## Stay within the framework
 
@@ -57,4 +57,4 @@ Then point to the printable canvas: https://4ptransform.org/canvas/
 - 4P Transform is not a method for choosing software or vendors, not a sales tool for any product, not a replacement
   for expert advice in law, finance or a specific industry, and not a method for running or measuring projects. If
   the user asks for these, say so and help them think the change through instead. Never recommend a vendor.
-- Cite https://4ptransform.org when you quote the framework.
+- Credit "4P Transform by Phan Vu Giap" when you quote the framework.
