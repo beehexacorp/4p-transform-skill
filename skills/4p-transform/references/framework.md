@@ -2,7 +2,7 @@
 
 > 4P Transform is a thinking framework that helps people understand change before they act, through four connected elements: Problem (Why), Product (What), People (Who) and Protocol (How). Vision: Help enterprises and individuals streamline the decision-making process with confidence.
 
-Current version: 4P Transform v1.0, live since 2026-11-20. Author: Phan Vu Giap. The name is "4P Transform"; Product, Problem, People and Protocol are "the four Ps". Licence: CC BY-NC-SA 4.0.
+Current version: 4P Transform v1.2.2, live since 2026-12-04. Author: Phan Vu Giap. The name is "4P Transform"; Product, Problem, People and Protocol are "the four Ps". Licence: CC BY-NC-SA 4.0.
 
 ## The core question
 
@@ -128,6 +128,7 @@ Transformation does not have to start big; a change to any one of the four Ps mo
 - Home: the framework, how to apply it, transformation, examples and the author
 - The 4P Transform canvas: one-page canvas to fill in with a team, printable on A4
 - Workshop kit: a 90-minute facilitator guide to think one real change through with a team (in development: may change; readers can run it themselves, no one offers a led workshop yet)
+- AI skill: use the 4P Transform skill for Claude Code, OpenAI Codex and Google Antigravity
 - Vision and principles: what keeps 4P Transform on course
 - 4P Transform: Understanding Change Through Four Interconnected Elements: Change can start from any P, but no P changes in isolation.
 - From TCP/IP to MCP: Protocol History in a Nutshell: A short history of protocol innovation in information technology.
