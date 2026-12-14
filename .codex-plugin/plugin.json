@@ -1,6 +1,6 @@
 {
   "name": "4p-transform",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "description": "4P Transform by Phan Vu Giap: think a change through with Problem (Why), Product (What), People (Who) and Protocol (How), with Protocol at the centre.",
   "author": {
     "name": "Phan Vu Giap",
@@ -26,6 +26,8 @@
       "Walk through the four Ps",
       "Fill the one-page 4P Transform canvas"
     ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
     "websiteURL": "https://4ptransform.org",
     "supportURL": "https://github.com/beehexacorp/4p-transform-skill/issues",
     "privacyPolicyURL": "https://4ptransform.org/privacy/",
